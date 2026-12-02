@@ -1,0 +1,7 @@
+min_maki_version = "0.7.4"
+
+[permissions]
+# maki.agent.session writes the recap with a model.
+agent = true
+# maki.session.messages reads the transcript to summarize.
+session_read = true
