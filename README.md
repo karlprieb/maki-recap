@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.webp" alt="maki-recap" width="100%" style="border-radius: 7px">
+</p>
+
 # maki-recap
 
 A maki plugin that writes a short recap card into a chat after it sits idle. It is a port of the pi `recap` extension (nicknisi/pi-extensions).
